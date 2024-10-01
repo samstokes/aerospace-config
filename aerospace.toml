@@ -78,6 +78,10 @@ outer.right =      4
 
 # All possible commands: https://nikitabobko.github.io/AeroSpace/commands
 
+# Disable annoying and useless "hide application" shortcut
+cmd-h = []     # Disable "hide application"
+cmd-alt-h = [] # Disable "hide others"
+
 # See: https://nikitabobko.github.io/AeroSpace/commands#exec-and-forget
 # You can uncomment the following lines to open up terminal with alt + enter shortcut (like in i3)
 # alt-enter = '''exec-and-forget osascript -e '
